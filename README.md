@@ -1,2 +1,2 @@
 # python-program-
-"student details"
+TO DEVELOPING A PROGRAM TO KNOW THE DETAILS OF THE STUDENT
